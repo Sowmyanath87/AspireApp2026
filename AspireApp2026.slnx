@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="AspireApp2026.AppHost/AspireApp2026.AppHost.csproj" />
+  <Project Path="AspireApp2026.Server/AspireApp2026.Server.csproj" />
+  <Project Path="frontend/frontend.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
